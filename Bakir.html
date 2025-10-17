@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+
+<head>
+
+    <title>GOD'S WILL ORPHANAGE AND COMMUNITY SUPPORT CENTER</title>
+    <meta name="description" content="GOD'S WILL ORPHANAGE AND COMMUNITY SUPPORT CENTER focuses on creating opportunities where they don't exist in situations of social vulnerability.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #005f87;
+            --secondary: #e74c3c;
+            --accent: #f39c12;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --success: #28a745;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo img {
+            height: 50px;
+            margin-right: 10px;
+        }
+        
+        .logo span {
+            color: var(--accent);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 2rem;
+            position: relative;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            padding: 0.5rem 0;
+        }
+        
+        nav ul li a:hover {
+            color: var(--accent);
+        }
+        
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            bottom: 0;
+            left: 0;
+            transition: width 0.3s;
+        }
+        
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: white;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('02.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 0.8rem 1.8rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .btn:hover {
+            background-color: #c0392b;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn-secondary {
+            background-color: var(--accent);
+        }
+        
+        .btn-secondary:hover {
+            background-color: #e67e22;
+        }
+        
+        .btn-large {
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .about {
+            padding: 5rem 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 3px;
+            background: var(--accent);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-title p {
+            color: #777;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .about-img {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-img img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s;
+        }
+        
+        .about-img:hover img {
+            transform: scale(1.05);
+        }
+        
+        .about-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+        
+        .about-text p {
+            margin-bottom: 1.5rem;
+            color: #555;
+        }
+        
+        .mission-vision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .mission, .vision {
+            background-color: var(--light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .mission h4, .vision h4 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .programs {
+            padding: 5rem 0;
+            background-color: var(--light);
+        }
+        
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .program-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .program-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .program-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .program-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .program-card:hover .program-img img {
+            transform: scale(1.1);
+        }
+        
+        .program-content {
+            padding: 1.5rem;
+        }
+        
+        .program-content h3 {
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+        
+        .program-content p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+        
+        .program-stats {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+        
+        .impact {
+            padding: 4rem 0;
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+        }
+        
+        .impact .section-title h2 {
+            color: white;
+        }
+        
+        .impact .section-title p {
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .stat-item {
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .stat-item h3 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+        
+        .stat-item p {
+            font-size: 1.2rem;
+        }
+        
+        .donation {
+            padding: 5rem 0;
+            background-color: white;
+        }
+        
+        .donation-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .donation-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .donation-option {
+            background-color: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+        
+        .donation-option:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .donation-option i {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+        
+        .donation-option h4 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        .gallery {
+            padding: 5rem 0;
+            background-color: var(--light);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .gallery-item {
+            height: 250px;
+            overflow: hidden;
+            border-radius: 8px;
+            position: relative;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 1rem;
+            transform: translateY(100%);
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover .gallery-caption {
+            transform: translateY(0);
+        }
+        
+        .testimonials {
+            padding: 5rem 0;
+            background-color: white;
+        }
+        
+        .testimonial-slider {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .testimonial {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            display: none;
+        }
+        
+        .testimonial.active {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .testimonial img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 3px solid var(--secondary);
+        }
+        
+        .testimonial p {
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+        
+        .testimonial h4 {
+            color: var(--primary);
+        }
+        
+        .testimonial .role {
+            color: var(--secondary);
+            font-size: 0.9rem;
+        }
+        
+        .slider-controls {
+            display: flex;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+        
+        .slider-dot {
+            width: 12px;
+            height: 12px;
+            background-color: #ccc;
+            border-radius: 50%;
+            margin: 0 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .slider-dot.active {
+            background-color: var(--secondary);
+        }
+        
+        .newsletter {
+            padding: 4rem 0;
+            background-color: var(--secondary);
+            color: white;
+            text-align: center;
+        }
+        
+        .newsletter h2 {
+            margin-bottom: 1rem;
+        }
+        
+        .newsletter p {
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+        
+        .newsletter-form {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .newsletter-form input {
+            flex: 1;
+            padding: 0.8rem 1rem;
+            border: none;
+            border-radius: 5px 0 0 5px;
+            font-size: 1rem;
+        }
+        
+        .newsletter-form button {
+            padding: 0 1.5rem;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .newsletter-form button:hover {
+            background-color: #004a6a;
+        }
+        
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-column h3 {
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+        }
+        
+        .footer-column p {
+            color: #bbb;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-column ul li a {
+            color: #bbb;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: white;
+        }
+        
+        .contact-info {
+            margin-top: 1rem;
+        }
+        
+        .contact-info li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.8rem;
+        }
+        
+        .contact-info i {
+            margin-right: 0.8rem;
+            color: var(--accent);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .social-links a {
+            color: white;
+            background-color: rgba(255, 255, 255, 0.1);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--accent);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #bbb;
+            font-size: 0.9rem;
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            max-width: 500px;
+            width: 90%;
+            position: relative;
+            animation: modalFadeIn 0.3s ease-out;
+        }
+        
+        @keyframes modalFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #777;
+            transition: color 0.3s;
+        }
+        
+        .close-modal:hover {
+            color: var(--secondary);
+        }
+        
+        .donation-form h3 {
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            text-align: center;
+        }
+        
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #555;
+            font-weight: 500;
+        }
+        
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .form-group input:focus, .form-group select:focus {
+            border-color: var(--primary);
+            outline: none;
+        }
+        
+        .donation-amounts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .donation-amount {
+            flex: 1 0 calc(33.333% - 10px);
+            text-align: center;
+            padding: 0.8rem;
+            background-color: #f5f5f5;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+            min-width: 80px;
+        }
+        
+        .donation-amount:hover, .donation-amount.active {
+            background-color: var(--secondary);
+            color: white;
+        }
+        
+        .submit-donation {
+            width: 100%;
+            margin-top: 1rem;
+        }
+        
+        @media (max-width: 992px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-img {
+                order: -1;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: var(--primary);
+                flex-direction: column;
+                padding: 1rem;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            }
+            
+            nav ul.show {
+                display: flex;
+            }
+            
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .mission-vision {
+                grid-template-columns: 1fr;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+            
+            .newsletter-form input {
+                border-radius: 5px;
+                margin-bottom: 0.5rem;
+            }
+            
+            .newsletter-form button {
+                border-radius: 5px;
+                padding: 0.8rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .donation-amount {
+                flex: 1 0 calc(50% - 10px);
+            }
+            
+            .hero {
+                height: 70vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <img src="logo.jpg" alt="GOD'S WILL ORPHANAGE Logo">
+                    <span>GOD'S_WILL ORPHANAGE</span>AND COMMUNITY SUPPORT CENTER
+                </a>
+                <nav>
+                    <ul id="nav-menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#impact">Impact</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#donate">Donate</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Supporting Vulnerable Community Members, Especially Orphans</h1>
+            <p>Promoting human rights awareness and responsiveness to the rights of children, especially those with special needs in our community.</p>
+            <div class="hero-buttons">
+                <a href="#donate" class="btn btn-large">Donate Now</a>
+                <a href="#programs" class="btn btn-secondary btn-large">Our Programs</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Mission</h2>
+                <p>For 4 years, we've been transforming the lives of vulnerable children in Uganda through comprehensive support programs.</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who We Are</h3>
+                    <p>GOD'S WILL ORPHANAGE is a registered non-profit organization dedicated to helping orphans, homeless children, and vulnerable youth in Uganda. Founded in 2021, we currently care for 20+ children full-time.</p>
+                    <p>Many of the children in our care have lost their parents due to tribal and political conflicts, HIV/AIDS, poverty, or other tragic circumstances. We provide a loving home, education, healthcare, and most importantly, hope for a better future.</p>
+                    <div class="mission-vision">
+                        <div class="mission">
+                            <h4>Our Mission</h4>
+                            <p>To empower children through talent development and poverty eradication initiatives.</p>
+                        </div>
+                        <div class="vision">
+                            <h4>Our Vision</h4>
+                            <p>To promote economic empowerment programs among children through project identification, planning and management.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-img">
+                    <img src="02.jpg" alt="Children at GOD'S WILL ORPHANAGE">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="programs" id="programs">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Programs</h2>
+                <p>We run comprehensive programs designed to meet the physical, emotional, and educational needs of vulnerable children.</p>
+            </div>
+            <div class="programs-grid" id="programs-container"></div>
+        </div>
+    </section>
+
+    <section class="impact" id="impact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Impact</h2>
+                <p>Through your generous support, we've been able to make a real difference in children's lives.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3 id="children-helped">20+</h3>
+                    <p>Children Currently in our Support</p>
+                </div>
+                <div class="stat-item">
+                    <h3 id="meals-served">200+</h3>
+                    <p>Meals Served Monthly</p>
+                </div>
+                <div class="stat-item">
+                    <h3 id="school-kids">12+</h3>
+                    <p>Children in School</p>
+                </div>
+                <div class="stat-item">
+                    <h3 id="years-serving">4</h3>
+                    <p>Years of Service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Gallery</h2>
+                <p>See the faces of hope and transformation through our work.</p>
+            </div>
+            <div class="gallery-grid" id="gallery-container"></div>
+        </div>
+    </section>
+
+    <section class="donation" id="donate">
+        <div class="container">
+            <div class="donation-content">
+                <div class="section-title">
+                    <h2>Make a Difference</h2>
+                    <p>Your donation directly supports our programs and helps transform children's lives.</p>
+                </div>
+                <div class="donation-options">
+                    <div class="donation-option">
+                        <i class="fas fa-utensils"></i>
+                        <h4>Feed a Child</h4>
+                        <p>$25 can provides meals for a child for one month</p>
+                        <button class="btn" onclick="openDonationModal('Food & Nutrition Program', 25)">Donate</button>
+                    </div>
+                    <div class="donation-option">
+                        <i class="fas fa-book"></i>
+                        <h4>Educate a Child</h4>
+                        <p>$50 can covers school fees for one term</p>
+                        <button class="btn" onclick="openDonationModal('Education & Schooling', 50)">Donate</button>
+                    </div>
+                    <div class="donation-option">
+                        <i class="fas fa-home"></i>
+                        <h4>Shelter a Child</h4>
+                        <p>$100 may help to pay rent for our children's home</p>
+                        <button class="btn" onclick="openDonationModal('Shelter & Housing', 100)">Donate</button>
+                    </div>
+                </div>
+                <p>Or give any amount that's meaningful to you. Every dollar makes a difference.</p>
+                <button class="btn btn-large" id="general-donate-btn">Donate Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Success Stories</h2>
+                <p>Hear from those whose lives have been transformed through our programs.</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial active">
+                    <img src="07.jpg" alt="Sarah J.">
+                    <p>"Thanks to GOD'S WILL ORPHANAGE, children in my community now have food, shelter, and are going to school. After losing my husband, I didn't know how we would survive. Now we have hope for the future."</p>
+                    <h4>Kagoya Rose</h4>
+                    <p class="role">Beneficiary Mother</p>
+                </div>
+                <div class="testimonial">
+                    <img src="06.jpg" alt="Michael T.">
+                    <p>"I wasn't able to go to school before GOD'S WILL ORPHANAGE took me in. Now I'm in school and want to become a doctor to help others like me."</p>
+                    <h4>Kintu David</h4>
+                    <p class="role">Former Street Child</p>
+                </div>
+                <div class="testimonial">
+                    <img src="01.jpg" alt="Amina K.">
+                    <p>"As an illiterate mother, I wasn't aware about the rights of education for girl children until I came in contact with GOD'S WILL ORPHANAGE where they taught me about human rights awareness. Now my daughter is at school and wants to be a lawyer."</p>
+                    <h4>Mutesi Grace</h4>
+                    <p class="role">Community Mother</p>
+                </div>
+                <div class="slider-controls">
+                    <div class="slider-dot active" data-index="0"></div>
+                    <div class="slider-dot" data-index="1"></div>
+                    <div class="slider-dot" data-index="2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>Stay Connected</h2>
+            <p>Subscribe to our newsletter for updates on our work and how you can help.</p>
+            <form class="newsletter-form" id="newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About Us</h3>
+                    <p>GOD'S WILL ORPHANAGE supports vulnerable community members, especially orphans and vulnerable children in Uganda.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/zake.2021?igsh=MWp4anN0MXZhdXRneQ==" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@zake_2021" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.youtube.com/@zake.2021" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#programs">Our Programs</a></li>
+                        <li><a href="#impact">Our Impact</a></li>
+                        <li><a href="#donate">Donate</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>BULESA SUB COUNTY, BUGIRI DISTRICT, UGANDA</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+256 757 369 963</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>godswillorphanage05@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Financial Transparency</h3>
+                    <p>We are committed to transparency and accountability in all our operations.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GOD'S WILL ORPHANAGE. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <p>Registered Non-Profit Organization #BGR. 813/05N</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="donation-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="donation-form">
+                <h3>Make a Donation</h3>
+                <form id="donation-form">
+                    <div class="form-group">
+                        <label for="donor-name">Full Name</label>
+                        <input type="text" id="donor-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="donor-email">Email</label>
+                        <input type="email" id="donor-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="donor-phone">Phone Number</label>
+                        <input type="tel" id="donor-phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="donation-cause">Select Program (Optional)</label>
+                        <select id="donation-cause">
+                            <option value="">General Donation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Donation Amount (USD)</label>
+                        <div class="donation-amounts">
+                            <div class="donation-amount" data-amount="10">$10</div>
+                            <div class="donation-amount" data-amount="25">$25</div>
+                            <div class="donation-amount" data-amount="50">$50</div>
+                            <div class="donation-amount" data-amount="100">$100</div>
+                            <div class="donation-amount" data-amount="250">$250</div>
+                            <div class="donation-amount" data-amount="500">$500</div>
+                        </div>
+                        <input type="number" id="custom-amount" placeholder="Or enter custom amount">
+                    </div>
+                    <div class="form-group">
+                        <label for="donation-message">Message (Optional)</label>
+                        <textarea id="donation-message" rows="3" placeholder="Any special instructions or dedication"></textarea>
+                    </div>
+                    <button type="submit" class="btn submit-donation">Proceed to Payment</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.getElementById('mobile-menu');
+            const navMenu = document.getElementById('nav-menu');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                navMenu.classList.toggle('show');
+            });
+            
+            document.querySelectorAll('#nav-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('show');
+                });
+            });
+            
+            const programs = [
+                {
+                    id: 1,
+                    title: "Food & Nutrition Program",
+                    description: "We provide daily nutritious meals to ensure children grow up healthy and strong. Many children come to us malnourished and in need of immediate food support.",
+                    image: "FOOD.JPG",
+                    stats: "$25 feeds a child for a month"
+                },
+                {
+                    id: 2,
+                    title: "Education & Schooling",
+                    description: "We pay school fees, provide uniforms, books and supplies to ensure children receive quality education. Education is the key to breaking the cycle of poverty.",
+                    image: "02.jpg",
+                    stats: "12+ children currently in school"
+                },
+                {
+                    id: 3,
+                    title: "Medical Care Program",
+                    description: "We provide healthcare services, pay medical bills, and ensure children have access to essential medicines and treatments when they fall ill.",
+                    image: "medic.jpg",
+                    stats: "Monthly health checkups for all children"
+                },
+                {
+                    id: 4,
+                    title: "Shelter & Housing",
+                    description: "We provide safe housing for orphans and pay rent for vulnerable families at risk of homelessness. A safe home is the foundation for stability.",
+                    image: "05.jpg",
+                    stats: "Safe housing for 20+ children"
+                },
+                {
+                    id: 5,
+                    title: "Clothing & Essentials",
+                    description: "We provide clothing, shoes, bedding and other essential items to ensure children's basic needs are met with dignity.",
+                    image: "clothing.jpg",
+                    stats: "Seasonal clothing distributions"
+                },
+                {
+                    id: 6,
+                    title: "Community Outreach",
+                    description: "We extend support to vulnerable families in the community through food distributions, counseling, and emergency assistance.",
+                    image: "comm.jpg",
+                    stats: "Helping 50+ families monthly"
+                }
+            ];
+
+            const programsContainer = document.getElementById('programs-container');
+            programs.forEach(program => {
+                const programCard = document.createElement('div');
+                programCard.className = 'program-card';
+                programCard.innerHTML = `
+                    <div class="program-img">
+                        <img src="${program.image}" alt="${program.title}">
+                    </div>
+                    <div class="program-content">
+                        <h3>${program.title}</h3>
+                        <p>${program.description}</p>
+                        <div class="program-stats">
+                            <span>${program.stats}</span>
+                            <button class="btn" onclick="openDonationModal('${program.title}')">Support</button>
+                        </div>
+                    </div>
+                `;
+                programsContainer.appendChild(programCard);
+            });
+
+            const galleryItems = [
+                {
+                    image: "1.jpg",
+                    caption: "Children at our learning center"
+                },
+                {
+                    image: "Food1.jpg",
+                    caption: "Daily nutritious meals"
+                },
+                {
+                    image: "04.jpg",
+                    caption: "School children in uniform"
+                },
+                {
+                    image: "comm.jpg",
+                    caption: "Community outreach program"
+                },
+                {
+                    image: "medic.jpg",
+                    caption: "Medical checkup day"
+                },
+                {
+                    image: "educ.jpg",
+                    caption: "Learning new skills"
+                }
+            ];
+
+            const galleryContainer = document.getElementById('gallery-container');
+            galleryItems.forEach(item => {
+                const galleryItem = document.createElement('div');
+                galleryItem.className = 'gallery-item';
+                galleryItem.innerHTML = `
+                    <img src="${item.image}" alt="${item.caption}">
+                    <div class="gallery-caption">${item.caption}</div>
+                `;
+                galleryContainer.appendChild(galleryItem);
+            });
+
+            const causeSelect = document.getElementById('donation-cause');
+            programs.forEach(program => {
+                const option = document.createElement('option');
+                option.value = program.id;
+                option.textContent = program.title;
+                causeSelect.appendChild(option);
+            });
+
+            const animateStats = () => {
+                const childrenHelped = document.getElementById('children-helped');
+                const mealsServed = document.getElementById('meals-served');
+                const schoolKids = document.getElementById('school-kids');
+
+                const animateValue = (element, start, end, duration) => {
+                    let startTimestamp = null;
+                    const step = (timestamp) => {
+                        if (!startTimestamp) startTimestamp = timestamp;
+                        const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                        element.textContent = Math.floor(progress * (end - start) + start);
+                        if (progress < 1) {
+                            window.requestAnimationFrame(step);
+                        }
+                    };
+                    window.requestAnimationFrame(step);
+                };
+
+                animateValue(childrenHelped, 0, 20, 2000);
+                animateValue(mealsServed, 0, 200, 2000);
+                animateValue(schoolKids, 0, 12, 2000);
+            };
+
+            const statsSection = document.querySelector('.impact');
+            const observer = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting) {
+                    animateStats();
+                    observer.unobserve(statsSection);
+                }
+            }, { threshold: 0.5 });
+
+            observer.observe(statsSection);
+
+            const testimonials = document.querySelectorAll('.testimonial');
+            const dots = document.querySelectorAll('.slider-dot');
+            let currentTestimonial = 0;
+
+            const showTestimonial = (index) => {
+                testimonials.forEach(testimonial => testimonial.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                testimonials[index].classList.add('active');
+                dots[index].classList.add('active');
+                currentTestimonial = index;
+            };
+
+            dots.forEach(dot => {
+                dot.addEventListener('click', () => {
+                    showTestimonial(parseInt(dot.dataset.index));
+                });
+            });
+
+            setInterval(() => {
+                currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+                showTestimonial(currentTestimonial);
+            }, 5000);
+
+            const donationModal = document.getElementById('donation-modal');
+            const generalDonateBtn = document.getElementById('general-donate-btn');
+            const closeModal = document.querySelector('.close-modal');
+
+            window.openDonationModal = function(causeName = '', amount = 0) {
+                donationModal.style.display = 'flex';
+                
+                if (causeName) {
+                    const options = causeSelect.options;
+                    for (let i = 0; i < options.length; i++) {
+                        if (options[i].text === causeName) {
+                            causeSelect.value = options[i].value;
+                            break;
+                        }
+                    }
+                }
+                
+                if (amount > 0) {
+                    document.querySelectorAll('.donation-amount').forEach(btn => {
+                        btn.classList.remove('active');
+                    });
+                    
+                    document.getElementById('custom-amount').value = amount;
+                }
+            };
+
+            generalDonateBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                openDonationModal();
+            });
+
+            closeModal.addEventListener('click', () => {
+                donationModal.style.display = 'none';
+            });
+
+            window.addEventListener('click', (e) => {
+                if (e.target === donationModal) {
+                    donationModal.style.display = 'none';
+                }
+            });
+
+            const donationAmounts = document.querySelectorAll('.donation-amount');
+            const customAmount = document.getElementById('custom-amount');
+
+            donationAmounts.forEach(amount => {
+                amount.addEventListener('click', () => {
+                    donationAmounts.forEach(a => a.classList.remove('active'));
+                    amount.classList.add('active');
+                    customAmount.value = '';
+                });
+            });
+
+            customAmount.addEventListener('focus', () => {
+                donationAmounts.forEach(a => a.classList.remove('active'));
+            });
+
+            const donationForm = document.getElementById('donation-form');
+            donationForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                const name = document.getElementById('donor-name').value;
+                const email = document.getElementById('donor-email').value;
+                const phone = document.getElementById('donor-phone').value;
+                const causeId = document.getElementById('donation-cause').value;
+                const causeTitle = causeId ? document.getElementById('donation-cause').options[document.getElementById('donation-cause').selectedIndex].text : 'General Donation';
+                const message = document.getElementById('donation-message').value;
+                
+                let amount = 0;
+                const activeAmount = document.querySelector('.donation-amount.active');
+                if (activeAmount) {
+                    amount = activeAmount.dataset.amount;
+                } else if (customAmount.value) {
+                    amount = customAmount.value;
+                }
+                
+                if (!amount || amount <= 0) {
+                    alert('Please select or enter a valid donation amount');
+                    return;
+                }
+                
+                const confirmationMessage = `Thank you, ${name}, for your donation of $${amount}${causeId ? ' to "' + causeTitle + '"' : ''}.`;
+                
+                alert(confirmationMessage + ' A confirmation has been sent to ' + email + '.');
+                
+                donationForm.reset();
+                donationAmounts.forEach(a => a.classList.remove('active'));
+                donationModal.style.display = 'none';
+            });
+
+            const newsletterForm = document.getElementById('newsletter-form');
+            newsletterForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const email = newsletterForm.querySelector('input').value;
+                alert(`Thank you for subscribing with ${email}! You'll receive our updates soon.`);
+                newsletterForm.reset();
+            });
+        });
+    </script>
+</body>
+</html>
